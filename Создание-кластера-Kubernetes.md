@@ -2,10 +2,13 @@
 `sudo kubeadm config images pull `
 
 Инициализация кластера на мастер-ноде:
+
 `sudo kubeadm init` (выдаст ссылку для подключения worker-нод)
 
 `mkdir -p $HOME/.kube`
+
 `sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config `
+
 `sudo chown $(id -u):$(id -g) $HOME/.kube/config `
 
 Подключение worker-нод (токен выдаст мастер):

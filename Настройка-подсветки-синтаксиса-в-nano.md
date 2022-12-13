@@ -2,6 +2,7 @@ sudo nano /usr/share/nano/yaml.nanorc
 
 Содержимое файла:
 
+``
 # Supports `YAML` files
 syntax "YAML" "\.ya?ml$"
 header "^(---|===)" "%YAML"

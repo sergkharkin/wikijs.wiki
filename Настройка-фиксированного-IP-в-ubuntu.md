@@ -2,8 +2,9 @@
 
 Пример:
 
-`
+
 # This is the network config written by 'subiquity'
+`
 network:
   ethernets:
     ens160:
@@ -16,7 +17,6 @@ network:
       optional: true
   version: 2
   renderer: networkd
-
 
 `
 
